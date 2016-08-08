@@ -1,4 +1,4 @@
-## install node>4.0.0 
+## 步骤
 
 1、安装git和python 2.7+
 
