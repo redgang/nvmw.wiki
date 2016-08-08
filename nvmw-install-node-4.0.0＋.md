@@ -6,6 +6,9 @@
 
 3、下载[npm](https://github.com/npm/npm)包，改名为npm.zip
 
+4、在nvmw目录下新建v4.4.0目录，将npm.zip文件存放在此文件夹下
+
+
 ***
 
 ### 参考
